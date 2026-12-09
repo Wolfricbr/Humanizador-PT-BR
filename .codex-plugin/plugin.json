@@ -1,0 +1,32 @@
+{
+  "author": {
+    "name": "Flavio Lomeu"
+  },
+  "description": "Escrita e revisão natural em português brasileiro, com preservação de fatos, voz autoral e intenção.",
+  "interface": {
+    "capabilities": [
+      "Revisar textos",
+      "Adaptar voz autoral",
+      "Escrever em português brasileiro"
+    ],
+    "category": "Productivity",
+    "defaultPrompt": [
+      "Revise meu texto mantendo minha voz.",
+      "Humanize este texto em português brasileiro."
+    ],
+    "developerName": "Flavio Lomeu",
+    "displayName": "Humanizador PT-BR",
+    "longDescription": "Revisa e produz textos naturais em português brasileiro, com oito modos de escrita, preservando a voz do autor, fatos e sentido. Não usa serviços externos.",
+    "shortDescription": "Escrita natural em PT-BR"
+  },
+  "keywords": [
+    "português brasileiro",
+    "revisão",
+    "escrita",
+    "humanizer"
+  ],
+  "license": "MIT",
+  "name": "humanizer-ptbr",
+  "skills": "./skills/",
+  "version": "1.0.0"
+}
