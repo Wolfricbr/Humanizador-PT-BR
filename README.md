@@ -28,11 +28,45 @@ O Humanizador PT-BR adapta o [Humanizer](https://github.com/blader/humanizer), d
 - [Exemplos de revisão e casos de regressão](./skills/humanizer-ptbr/references/exemplos.md) para avaliação manual.
 - Sem executáveis, hooks, MCP ou serviços externos próprios. O processamento depende do agente utilizado.
 
-## Exemplo
+## Exemplos de humanização
+
+Exemplos ilustrativos de como a skill pode revisar diferentes tipos de texto, preservando o sentido e as informações originais.
+
+### 1. Comunicação institucional — gerundismo
 
 **Antes:** Informamos que estaremos realizando a manutenção do sistema das 14h às 16h.
 
 **Depois:** O sistema passará por manutenção das 14h às 16h.
+
+### 2. Redes sociais — entusiasmo artificial
+
+**Antes:** É com imensa alegria que anunciamos uma novidade incrível: a nova versão do nosso aplicativo já está disponível para download!
+
+**Depois:** A nova versão do nosso aplicativo já está disponível para download!
+
+### 3. Texto jornalístico — adjetivação e relevância inflada
+
+**Antes:** Em um marco extremamente significativo para a mobilidade urbana, a prefeitura inaugurou três estações de bicicletas compartilhadas nesta segunda-feira.
+
+**Depois:** A prefeitura inaugurou três estações de bicicletas compartilhadas nesta segunda-feira.
+
+### 4. Documentação técnica — jargão desnecessário
+
+**Antes:** Para potencializar a eficiência do fluxo de trabalho, é fundamental realizar a reinicialização do aplicativo após a instalação do plugin.
+
+**Depois:** Após instalar o plugin, reinicie o aplicativo.
+
+### 5. Texto editorial — contraste vazio e redundância
+
+**Antes:** A falta de manutenção não é apenas um problema de infraestrutura — é um obstáculo à circulação dos moradores. Quando a chuva alaga a passagem, quem depende dela precisa fazer um desvio de 20 minutos. Esse é um desafio que não pode ser ignorado.
+
+**Depois:** A falta de manutenção dificulta a circulação dos moradores. Quando chove e a passagem alaga, quem depende dela precisa fazer um desvio de 20 minutos.
+
+### 6. Voz autoral — preservação da ironia
+
+**Antes:** O aplicativo travou três vezes hoje. Uma maravilha, né? Além disso, é importante destacar que perdi o arquivo em todas as ocasiões.
+
+**Depois:** O aplicativo travou três vezes hoje. Uma maravilha, né? Perdi o arquivo nas três.
 
 ## Instalação
 
@@ -91,6 +125,46 @@ Adaptação do [Humanizer original](https://github.com/blader/humanizer) (versã
 - Preserves factual claims, names, numbers, quotations, uncertainty and intentional rhetorical choices.
 - Includes examples and manual regression cases.
 - No bundled executables, hooks, MCP or external services of its own. Processing depends on the host agent.
+
+### Editing examples (in Brazilian Portuguese)
+
+These illustrative before-and-after examples show how the skill can revise different kinds of writing while preserving meaning and factual claims. The samples remain in Brazilian Portuguese because that is the skill's target language.
+
+#### 1. Institutional communication — unnecessary wordiness
+
+**Before:** Informamos que estaremos realizando a manutenção do sistema das 14h às 16h.
+
+**After:** O sistema passará por manutenção das 14h às 16h.
+
+#### 2. Social media — exaggerated enthusiasm
+
+**Before:** É com imensa alegria que anunciamos uma novidade incrível: a nova versão do nosso aplicativo já está disponível para download!
+
+**After:** A nova versão do nosso aplicativo já está disponível para download!
+
+#### 3. News writing — inflated significance
+
+**Before:** Em um marco extremamente significativo para a mobilidade urbana, a prefeitura inaugurou três estações de bicicletas compartilhadas nesta segunda-feira.
+
+**After:** A prefeitura inaugurou três estações de bicicletas compartilhadas nesta segunda-feira.
+
+#### 4. Technical documentation — unnecessary jargon
+
+**Before:** Para potencializar a eficiência do fluxo de trabalho, é fundamental realizar a reinicialização do aplicativo após a instalação do plugin.
+
+**After:** Após instalar o plugin, reinicie o aplicativo.
+
+#### 5. Editorial writing — formulaic contrast and repetition
+
+**Before:** A falta de manutenção não é apenas um problema de infraestrutura — é um obstáculo à circulação dos moradores. Quando a chuva alaga a passagem, quem depende dela precisa fazer um desvio de 20 minutos. Esse é um desafio que não pode ser ignorado.
+
+**After:** A falta de manutenção dificulta a circulação dos moradores. Quando chove e a passagem alaga, quem depende dela precisa fazer um desvio de 20 minutos.
+
+#### 6. Authorial voice — preserving irony
+
+**Before:** O aplicativo travou três vezes hoje. Uma maravilha, né? Além disso, é importante destacar que perdi o arquivo em todas as ocasiões.
+
+**After:** O aplicativo travou três vezes hoje. Uma maravilha, né? Perdi o arquivo nas três.
 
 ### Installation and usage
 
